@@ -4,7 +4,7 @@ export function errorHandler(
   err: any,
   req: Request,
   res: Response,
-  next: NextFunction,
+   _next: NextFunction
 ) {
     console.log(err.stack);
     const statusCode = err.status || 500;
